@@ -1,0 +1,12 @@
+{
+  "name": { "message": "WebPageCopier — full page screenshot" },
+  "description": { "message": "One click takes a screenshot of the whole page, scrolled to the end, and copies it to the clipboard." },
+  "actionTitle": { "message": "Copy a screenshot of the whole page (Alt+Shift+S)" },
+  "copied": { "message": "Screenshot of the page copied to the clipboard" },
+  "copiedShort": { "message": "Copied" },
+  "failed": { "message": "Could not take a screenshot of this page." },
+  "resultHint": { "message": "The page did not let the screenshot into the clipboard. Copy or download it here." },
+  "resultGone": { "message": "The screenshot is no longer available. Take it again." },
+  "copy": { "message": "Copy" },
+  "download": { "message": "Download PNG" }
+}
