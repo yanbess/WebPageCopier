@@ -23,3 +23,7 @@ To change the shortcut, open `chrome://extensions/shortcuts`.
 - Endless pages are cut at 30,000 CSS pixels. Very large screenshots are scaled down to fit the canvas limit of 32,000 pixels a side.
 - Pages that scroll inside an inner block instead of the window (some web apps) are captured only as the visible screen.
 - Chrome does not let extensions capture `chrome://` pages or the Chrome Web Store.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
